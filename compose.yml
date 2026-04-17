@@ -3,7 +3,7 @@ services:
     build: .
     image: carbone-mcp:latest
     ports:
-      - 3000:3000
+      - ${MCP_EXTERNAL_PORT:-3000}:3000
     environment:
       - CARBONE_API_KEY=${CARBONE_API_KEY:-}
       - CARBONE_BASE_URL=${CARBONE_BASE_URL:-https://api.carbone.io}
